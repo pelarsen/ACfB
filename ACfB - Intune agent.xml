@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SiPolicy xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" PolicyType="Supplemental Policy" xmlns="urn:schemas-microsoft-com:sipolicy">
+  <VersionEx>10.0.0.0</VersionEx>
+  <PlatformID>{2E07F7E4-194C-4D20-B7C9-6F44A6C5A234}</PlatformID>
+  <PolicyID>{2170FE29-73D1-438E-BC5D-8AAB2870C0CA}</PolicyID>
+  <BasePolicyID>{959A0F15-8985-4551-A208-5FFE9EDB3A70}</BasePolicyID>
+  <Rules>
+    <Rule>
+      <Option>Enabled:Unsigned System Integrity Policy</Option>
+    </Rule>
+    <Rule>
+      <Option>Enabled:Inherit Default Policy</Option>
+    </Rule>
+  </Rules>
+  <EKUs />
+  <FileRules />
+  <Signers>
+    <Signer ID="ID_SIGNER_A_019A7CB292937F8AA70ED2A742D45F75" Name="Allow CN = WiX Toolset (.NET Foundation) issued by .NET Foundation Projects Code Signing CA2">
+      <CertRoot Type="TBS" Value="A1BEDD53F9260FD3E0CB84900BF05837563BE8AEE86F613562196AE77804F456" />
+      <CertPublisher Value="WiX Toolset (.NET Foundation)" />
+    </Signer>
+    <Signer ID="ID_SIGNER_A_019A91C3849277D086510D17C2CA718C" Name="Allow CN = WiX Toolset (.NET Foundation) issued by .NET Foundation Projects Code Signing CA">
+      <CertRoot Type="TBS" Value="B6D27A37A95C0A174C66496B3225B11A6250846BBC31FCA10D69D61F92DF5084" />
+      <CertPublisher Value="WiX Toolset (.NET Foundation)" />
+    </Signer>
+    <Signer ID="ID_SIGNER_A_019A7CB292937766BE3945BF980E139E" Name=".NET Foundation Projects Code Signing CA">
+      <CertRoot Type="TBS" Value="B6D27A37A95C0A174C66496B3225B11A6250846BBC31FCA10D69D61F92DF5084" />
+      <CertPublisher Value="Windows Community Toolkit (.NET Foundation)" />
+    </Signer>
+  </Signers>
+  <SigningScenarios>
+    <SigningScenario Value="12" ID="ID_SIGNINGSCENARIO_WINDOWS" FriendlyName="User Mode Code Integrity">
+      <ProductSigners>
+        <AllowedSigners>
+          <AllowedSigner SignerId="ID_SIGNER_A_019A7CB292937F8AA70ED2A742D45F75" />
+          <AllowedSigner SignerId="ID_SIGNER_A_019A7CB292937766BE3945BF980E139E" />
+          <AllowedSigner SignerId="ID_SIGNER_A_019A91C3849277D086510D17C2CA718C" />
+        </AllowedSigners>
+      </ProductSigners>
+    </SigningScenario>
+    <SigningScenario Value="131" ID="ID_SIGNINGSCENARIO_DRIVERS_1" FriendlyName="Kernel Mode Code Integrity">
+      <ProductSigners />
+    </SigningScenario>
+  </SigningScenarios>
+  <UpdatePolicySigners />
+  <CiSigners>
+    <CiSigner SignerId="ID_SIGNER_A_019A7CB292937F8AA70ED2A742D45F75" />
+    <CiSigner SignerId="ID_SIGNER_A_019A7CB292937766BE3945BF980E139E" />
+    <CiSigner SignerId="ID_SIGNER_A_019A91C3849277D086510D17C2CA718C" />
+  </CiSigners>
+  <HvciOptions>0</HvciOptions>
+  <Settings>
+    <Setting Provider="AllHostIds" Key="AllKeys" ValueName="EnterpriseDefinedClsId">
+      <Value>
+        <Boolean>true</Boolean>
+      </Value>
+    </Setting>
+    <Setting Provider="PolicyInfo" Key="Information" ValueName="Name">
+      <Value>
+        <String>WIX installer Cert</String>
+      </Value>
+    </Setting>
+    <Setting Provider="PolicyInfo" Key="Information" ValueName="Id">
+      <Value>
+        <String>2025-12-30</String>
+      </Value>
+    </Setting>
+  </Settings>
+</SiPolicy>
